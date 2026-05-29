@@ -1,0 +1,13 @@
+aiogram>=3.10
+telethon>=1.36
+aiosqlite>=0.20
+python-dotenv>=1.0
+aiogram
+aiosqlite
+python-dotenv
+telethon
+aiogram
+aiohttp
+aiosqlite
+python-dotenv
+telethon
